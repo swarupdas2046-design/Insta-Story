@@ -1,0 +1,79 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(to left, black, grey, black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+main h1 {
+  font-size: 38px;
+  color: transparent;
+  -webkit-text-stroke: 0.7px white;
+  background: linear-gradient(yellow, red, rgb(226, 25, 89), blue);
+  -webkit-background-clip: text;
+          background-clip: text;
+  font-family: monospace;
+}
+main .card {
+  height: 450px;
+  width: 300px;
+  border-radius: 10px;
+  border: 2px solid black;
+  background-color: rgba(18, 17, 17, 0.934);
+  position: relative;
+  overflow: hidden;
+}
+main .card .storyia {
+  height: 120px;
+  width: 100%;
+  padding: 20px 15px;
+  border-bottom: 1px solid black;
+  white-space: nowrap;
+  overflow: auto;
+  overflow-y: hidden;
+}
+main .card .storyia .stories {
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  background: linear-gradient(yellow, red, rgb(238, 128, 26), rgb(227, 10, 90));
+  padding: 3px;
+  display: inline-block;
+  margin-right: 8px;
+}
+main .card .storyia .stories img {
+  height: 100%;
+  width: 100%;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+main .card .full {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  display: none;
+  background-position: center;
+  background-size: cover;
+}
+
+.storyia::-webkit-scrollbar {
+  display: none;
+}/*# sourceMappingURL=style.css.map */
